@@ -1,0 +1,13 @@
+visit_id,household_code,visit_date,area_code,status,prevention_message_delivered,referral_offered,follow_up_due
+VIS-01,HH-001,2027-03-02,AREA-DEMO,completed,yes,yes,
+VIS-02,HH-002,2027-03-03,AREA-DEMO,completed,yes,yes,
+VIS-03,HH-003,2027-03-04,AREA-DEMO,completed,yes,yes,
+VIS-04,HH-004,2027-03-05,AREA-DEMO,completed,yes,yes,
+VIS-05,HH-005,2027-03-06,AREA-DEMO,completed,yes,yes,
+VIS-06,HH-006,2027-03-07,AREA-DEMO,completed,yes,no,
+VIS-07,HH-007,2027-03-08,AREA-DEMO,completed,yes,no,
+VIS-08,HH-008,2027-03-09,AREA-DEMO,completed,yes,no,
+VIS-09,HH-009,2027-03-10,AREA-DEMO,completed,yes,no,
+VIS-10,HH-001,2027-03-15,AREA-DEMO,completed,yes,yes,
+VIS-11,HH-010,2027-03-15,AREA-DEMO,declined,no,no,
+VIS-12,HH-011,2027-03-15,AREA-DEMO,no_contact,no,no,

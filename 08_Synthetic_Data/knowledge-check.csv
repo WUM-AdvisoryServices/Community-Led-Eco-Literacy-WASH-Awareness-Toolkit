@@ -1,0 +1,14 @@
+household_code,respondent_code,check_date,stage,item_1,item_2,item_3,item_4,item_5,total_score
+HH-001,R-001,2027-02-24,baseline,1,1,0,0,0,2
+HH-002,R-002,2027-02-24,baseline,1,1,0,0,0,2
+HH-003,R-003,2027-02-24,baseline,1,1,1,0,0,3
+HH-004,R-004,2027-02-24,baseline,1,0,0,0,0,1
+HH-005,R-005,2027-02-24,baseline,1,1,0,0,0,2
+HH-006,R-006,2027-02-24,baseline,1,1,1,0,0,3
+HH-007,R-007,2027-02-24,baseline,1,1,0,0,0,2
+HH-001,R-001,2027-06-20,endline,1,1,1,1,0,4
+HH-002,R-002,2027-06-20,endline,1,1,1,1,0,4
+HH-003,R-003,2027-06-20,endline,1,1,1,1,0,4
+HH-004,R-004,2027-06-20,endline,1,1,1,0,0,3
+HH-005,R-005,2027-06-20,endline,1,1,1,0,0,3
+HH-006,R-006,2027-06-20,endline,1,1,1,1,0,4

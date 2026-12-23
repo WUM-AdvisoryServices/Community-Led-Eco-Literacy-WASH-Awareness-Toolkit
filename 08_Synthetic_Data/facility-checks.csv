@@ -1,0 +1,7 @@
+school_id,check_date,stage,water_source_improved,water_available,sanitation_improved,sanitation_usable,sanitation_single_sex,handwashing_facility,handwashing_water,soap_available,access_issue,action_status
+SCH-DEMO-01,2027-02-20,baseline,yes,yes,yes,yes,yes,yes,yes,no,soap unavailable,open
+SCH-DEMO-01,2027-06-25,endline,yes,yes,yes,yes,yes,yes,yes,yes,,closed
+SCH-DEMO-02,2027-02-20,baseline,yes,yes,yes,yes,yes,yes,yes,no,soap unavailable,open
+SCH-DEMO-02,2027-06-25,endline,yes,yes,yes,yes,yes,yes,yes,yes,,closed
+SCH-DEMO-03,2027-02-20,baseline,yes,yes,yes,yes,yes,yes,yes,no,soap unavailable,open
+SCH-DEMO-03,2027-06-25,endline,yes,yes,yes,yes,yes,yes,yes,no,soap unavailable,open

@@ -1,0 +1,9 @@
+line_id,item,unit,quantity,unit_cost_pkr,line_total_pkr,basis
+B01,Training and materials,session,2,30000,60000,Illustrative planning allowance
+B02,Field mobilization stipends,adult,8,20000,160000,Illustrative planning allowance
+B03,Supervision and local transport,visit,12,8000,96000,Illustrative planning allowance
+B04,School club materials,school,3,22000,66000,Illustrative planning allowance
+B05,Community workshops,workshop,3,18000,54000,Illustrative planning allowance
+B06,Referral and laboratory support allowance,allowance,20,4000,80000,Illustrative planning allowance
+B07,Monitoring and reporting,lot,1,65000,65000,Illustrative planning allowance
+B08,Contingency,lot,1,58100,58100,Illustrative planning allowance

@@ -1,0 +1,6 @@
+referral_id,household_code,referral_date,acceptance_status,lab_handoff_required,handoff_due,handoff_confirmed_date,result_review_date,handback_due,handback_date,follow_up_status
+REF-01,HH-001,2027-03-02,accepted,yes,2027-03-20,2027-03-15,2027-03-25,2027-04-01,2027-03-28,closed
+REF-02,HH-002,2027-03-03,accepted,yes,2027-03-20,2027-03-18,2027-03-28,2027-04-04,2027-04-02,closed
+REF-03,HH-003,2027-03-04,accepted,yes,2027-03-25,2027-03-22,,,,awaiting_report
+REF-04,HH-004,2027-03-05,accepted,yes,2027-03-25,,,,,awaiting_handoff
+REF-05,HH-005,2027-03-06,declined,no,,,,,,closed

@@ -1,0 +1,4 @@
+school_id,session_id,session_date,theme,teacher_supervised,student_attendances,activity_summary,issue_id
+SCH-DEMO-01,CL-01,2027-06-08,Leak reporting,yes,13,Teacher logged tap leak,ISS-DEMO-01
+SCH-DEMO-02,CL-02,2027-06-09,Handwashing campaign,yes,11,Pupils led a peer demonstration,
+SCH-DEMO-03,CL-03,2027-06-15,Meeting review,yes,9,Next actions proposed,

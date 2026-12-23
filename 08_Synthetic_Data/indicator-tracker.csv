@@ -1,0 +1,7 @@
+indicator,cutoff,numerator,denominator,value,unit,evidence,notes
+Unique households reached,2027-06-25,9,,9,households,household-visits.csv,"10 completed contacts, 9 distinct codes"
+Qualified lab handoff for eligible referrals,2027-06-25,3,4,75,percent,referrals.csv,"Accepted, lab-required and due"
+Reviewed result handback,2027-06-25,2,2,100,percent,referrals.csv,Reviewed and due
+Mean matched household knowledge gain,2027-06-25,9,6,1.5,points out of 5,knowledge-check.csv,6 of 7 baseline respondents matched
+Functioning clubs,2027-06-25,2,3,2,clubs,club-register.csv,2 of 3 meet all criteria
+Schools with soap and water at handwashing facility,2027-06-25,2,3,2,schools,facility-checks.csv,Observed on endline visit
