@@ -31,3 +31,7 @@ The proposed scenario is six months in one Punjab district, with 3 primary schoo
 ## First steps for the field team
 
 Confirm the district and school approvals, assign a safeguarding focal point, verify a laboratory and authority referral route, and run a mock referral before household visits. Establish and assess a school baseline before clubs launch. Use anonymized or approved aggregate figures in public materials and maintain restricted operational records separately.
+
+## Short training videos
+
+The clips cover household water awareness and referrals, and a student-led WASH club activity. [Watch the two 36-second videos and read their transcripts](Videos/README.md).
