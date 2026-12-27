@@ -35,3 +35,15 @@ Confirm the district and school approvals, assign a safeguarding focal point, ve
 ## Short training videos
 
 The clips cover household water awareness and referrals, and a student-led WASH club activity. [Watch the two 36-second videos and read their transcripts](Videos/README.md).
+
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FCommunity-Led-Eco-Literacy-WASH-Awareness-Toolkit%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FCommunity-Led-Eco-Literacy-WASH-Awareness-Toolkit%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning counts and source are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.
