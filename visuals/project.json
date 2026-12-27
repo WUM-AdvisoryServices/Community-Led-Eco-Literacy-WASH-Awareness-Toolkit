@@ -1,0 +1,52 @@
+{
+  "project": "Community-Led Eco-Literacy and WASH Awareness Pilot",
+  "audience": "Primary school students, adult youth mobilizers and households in one proposed Punjab district",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "The toolkit proposes a six-month delivery period. The district, dates and local priority months await confirmation.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    6
+  ],
+  "demographics": {
+    "source": "Toolkit README and pilot charter · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Primary school students in WASH clubs",
+            "percent": null
+          },
+          {
+            "label": "Adult youth mobilizers (planned: 8)",
+            "percent": null
+          },
+          {
+            "label": "Unique households (planned: 240)",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Setting",
+        "categories": [
+          {
+            "label": "Three primary schools in one proposed Punjab district",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
